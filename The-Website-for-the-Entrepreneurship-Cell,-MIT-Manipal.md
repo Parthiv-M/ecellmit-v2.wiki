@@ -1,0 +1,1 @@
+This wiki is dedicated to explaining the codebase for the official website of E-Cell, MIT Manipal
