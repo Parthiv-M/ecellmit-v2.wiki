@@ -9,9 +9,17 @@ Fire up a terminal window and follow these steps
 - Run `npm install` to install all the required packages. The packages are automatically installed from your `package.json` file. Any warnings can be safely left alone unless you know how to fix them.
 
 ### Environment Variables
-- The front-end uses four environment variables as outlined in the `.example.env` file in the `src` directory. 
+- The front-end uses four environment variables as outlined in the `.example.env` file in the `client` directory [here](https://github.com/Parthiv-M/ecellmit-v2/blob/e5106b82edd6c24f673eed238531f205c002a4ec/client/.example.env). The purpose of each environment variable is outlined below.
 
-- To get it functional on your system, create a `.env` file in `src` directory and paste the environment variables with their corresponding values.
+`REACT_APP_SERVER_URL` : This contains the base URL that the frontend will use to make requests to the backend. When in development mode, it will make requests to the backend on localhost, while in production it will be the production URL where the backend is hosted. There should be no trailing `/` in the URL for the app to function properly.
+
+`REACT_APP_EMAILJS_SERVICE_ID` : Get it on https://dashboard.emailjs.com/admin after adding a service
+
+`REACT_APP_EMAILJS_PUBLIC_KEY` : Get it on https://dashboard.emailjs.com/admin inside the service
+
+`REACT_APP_EMAILJS_TEMPLATE_ID` : Get it on https://dashboard.emailjs.com/admin/templates after you create a template for the email
+
+- To get it functional on your system, create a `.env` file in `client` directory and paste the environment variables with their corresponding values.
 
 ### Seeing it live
 - Once the packages are installed and the environment variables are set up, you are ready to go. 
